@@ -1,6 +1,8 @@
 # Turnabout — every card is a sword upside-down and a shield upright: 48 two-ended cards, 6 rival duelists, rotate to attack
 
 [![make.fun bounty](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+[![rank](https://make.fun/badge/best-card-game-20261218-0000/NewLearnerDesign/card-game-20261218/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+[![reward](https://make.fun/badge/best-card-game-20261218-0000/NewLearnerDesign/card-game-20261218/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
 
 Every card in this deck has two ends. The red end is a **SWORD**, the
 blue end is a **SHIELD**, and the numbers are rolled apart — a great
